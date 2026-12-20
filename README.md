@@ -39,6 +39,9 @@ Key business insights
 4. Introduce product bundles to increase average transaction value.
 5. Investigate the success of Hell's Kitchen and apply relevant practices across other stores.
 6. Introduce customer loyalty initiatives to encourage repeat purchases and increase the average transaction value.
+
+INSIGHTS AND RECOMMENDATIONS ARE ON PROJECT PRESENTATION-POWEPOINT
+
 5. Tools Used
 Tool	Purpose
 Microsoft Excel	Sales data and calculations
